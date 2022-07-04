@@ -27,7 +27,6 @@
 │   └── index.php
 ├── languages
 │   └── tukutoi-cp-directory-integration.pot
-├── .DS_Store
 ├── LICENSE
 ├── README.txt
 ├── changelog.txt
